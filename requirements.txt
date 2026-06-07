@@ -1,0 +1,6 @@
+streamlit
+pandas
+pdfplumber
+rank_bm25
+sentence-transformers
+numpy
